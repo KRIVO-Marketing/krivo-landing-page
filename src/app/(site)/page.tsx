@@ -5,6 +5,7 @@ import { GradualBlur } from "@/components/home/GradualBlur";
 import { Hero } from "@/components/home/Hero";
 import { HowItWorks } from "@/components/home/HowItWorks";
 import { Method } from "@/components/home/Method";
+import { Partners } from "@/components/home/Partners";
 import { Problem } from "@/components/home/Problem";
 import { Results } from "@/components/home/Results";
 import { StickyCta } from "@/components/home/StickyCta";
@@ -27,6 +28,7 @@ export default function Home() {
         <Results />
         <HowItWorks />
         <Team />
+        <Partners />
         <Method />
         <Faq />
       </main>
